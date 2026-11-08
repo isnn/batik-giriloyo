@@ -1,0 +1,90 @@
+[
+  {
+    "id": "parang",
+    "name": "Parang",
+    "tags": [
+      "alami"
+    ],
+    "dimensions": "200 x 110 cm",
+    "price": 850000,
+    "image": "bg-004",
+    "dummy": false
+  },
+  {
+    "id": "kawung",
+    "name": "Kawung",
+    "tags": [
+      "sintetis"
+    ],
+    "dimensions": "200 x 110 cm",
+    "price": 750000,
+    "image": "bg-005",
+    "dummy": false
+  },
+  {
+    "id": "truntum",
+    "name": "Truntum",
+    "tags": [
+      "alami"
+    ],
+    "dimensions": "200 x 110 cm",
+    "price": 800000,
+    "image": "bg-006",
+    "dummy": false
+  },
+  {
+    "id": "ceplok",
+    "name": "Ceplok",
+    "tags": [
+      "sintetis"
+    ],
+    "dimensions": "200 x 110 cm",
+    "price": 800000,
+    "image": "bg-007",
+    "dummy": false
+  },
+  {
+    "id": "sidomukti",
+    "name": "Sidomukti",
+    "tags": [
+      "alami"
+    ],
+    "dimensions": "200 x 110 cm",
+    "price": 900000,
+    "image": "bg-004",
+    "dummy": true
+  },
+  {
+    "id": "sekar-jagad",
+    "name": "Sekar Jagad",
+    "tags": [
+      "sintetis"
+    ],
+    "dimensions": "200 x 110 cm",
+    "price": 950000,
+    "image": "bg-005",
+    "dummy": true
+  },
+  {
+    "id": "sidoasih",
+    "name": "Sidoasih",
+    "tags": [
+      "alami"
+    ],
+    "dimensions": "200 x 110 cm",
+    "price": 780000,
+    "image": "bg-006",
+    "dummy": true
+  },
+  {
+    "id": "gringsing",
+    "name": "Gringsing",
+    "tags": [
+      "sintetis"
+    ],
+    "dimensions": "200 x 110 cm",
+    "price": 820000,
+    "image": "bg-007",
+    "dummy": true
+  }
+]

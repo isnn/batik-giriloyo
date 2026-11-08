@@ -1,0 +1,371 @@
+{
+  "nav": {
+    "home": "Home",
+    "collection": "Collection",
+    "tours": "Tour Packages",
+    "order": "How to Order",
+    "contact": "Contact",
+    "more": "More",
+    "stories": "Stories",
+    "gallery": "Gallery",
+    "testimonials": "Testimonials",
+    "venue": "Facilities",
+    "cta": "Chat on WhatsApp"
+  },
+  "util": {
+    "open": "Open daily"
+  },
+  "hero": {
+    "eyebrow": "AUTHENTIC BATIK TULIS CENTER · IMOGIRI, BANTUL",
+    "h1": "Authentic batik tulis, drawn by hand in its own village.",
+    "body": "Shop batik cloth drawn by hand in the style of the Mataram court, or learn to canting directly with the artisans of Giriloyo.",
+    "cta1": "View collection",
+    "cta2": "Join a tour package",
+    "fact1": "Gallery open daily 08.00–16.00 WIB",
+    "fact2": "Jl. Imogiri Timur km 14",
+    "fact3": "Up to 500 participants, no minimum"
+  },
+  "intro": {
+    "cards": [
+      {
+        "title": "Shop batik",
+        "body": "Batik cloth drawn by hand in natural and synthetic dyes. Visit the gallery or order via WhatsApp.",
+        "link": "View collection"
+      },
+      {
+        "title": "Learn batik",
+        "body": "Canting on mori cloth, dyeing it, then taking your work home. For the public, schools, campuses and groups.",
+        "link": "View tour packages"
+      }
+    ]
+  },
+  "collection": {
+    "h2": "Batik tulis chosen by artisans",
+    "desc": "Motifs from the Yogyakarta and Solo courts, in natural and synthetic dyes, made by selected artisans in Giriloyo.",
+    "filter": {
+      "all": "All",
+      "alami": "Natural dye",
+      "sintetis": "Synthetic dye"
+    },
+    "badge": {
+      "alami": "NATURAL DYE",
+      "sintetis": "SYNTHETIC DYE"
+    },
+    "meta": "Batik tulis · 200 x 110 cm",
+    "ask": "Ask via WhatsApp",
+    "all": "View all collection",
+    "empty": "No products yet",
+    "motif": "{name} motif"
+  },
+  "tour": {
+    "h2": "Learn to canting in a cool, serene joglo.",
+    "desc": "Accompanied by a guide from the village. Solo, canting your own small piece of mori cloth, then processing it until it is finished. You may take the result home.",
+    "meta1": "Up to 500 participants, no minimum",
+    "meta2": "Flexible duration (2–4 hours)",
+    "steps": [
+      {
+        "title": "Canthing",
+        "body": "Drawing wax onto the mori cloth."
+      },
+      {
+        "title": "Dyeing",
+        "body": "Soaking the cloth in dye."
+      },
+      {
+        "title": "Boiling & washing",
+        "body": "The wax comes off, the colour is locked in."
+      },
+      {
+        "title": "Mbabar",
+        "body": "Dried and aired until finished."
+      }
+    ],
+    "cta": "Request a quote",
+    "all": "See all packages"
+  },
+  "order": {
+    "h2": "Three steps to batik at home",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Choose fabric",
+        "body": "Browse the collection and note the motifs you like."
+      },
+      {
+        "num": "02",
+        "title": "Chat & transfer",
+        "body": "Send a WhatsApp message with your full address, transfer, then confirm the payment."
+      },
+      {
+        "num": "03",
+        "title": "Ship & track",
+        "body": "Your batik ships via JNE, Tiki or POS. You can track the receipt number from this site."
+      }
+    ],
+    "cta": "Full ordering guide",
+    "hintTitle": "Prefer to visit in person?",
+    "hintBody": "The gallery is open daily, 08.00–16.00 WIB."
+  },
+  "stories": {
+    "h2": "From Giriloyo batik village",
+    "all": "See all stories",
+    "archiveDesc": "Stories about batik tulis, the artisans, and everyday life in Giriloyo Batik Village.",
+    "back": "Back to all stories",
+    "prev": "Previous story",
+    "next": "Next story",
+    "sample": "This story is sample text and will be replaced with the real article.",
+    "ctaTitle": "Want to see it for yourself?",
+    "ctaBody": "Come to Giriloyo and learn to canting with the artisans.",
+    "ctaButton": "See tour packages",
+    "dummy": true
+  },
+  "testimonials": {
+    "h2": "From those who have visited",
+    "items": [
+      {
+        "quote": "The children learned the canting straight from the artisans. They were so patient, and the cloth came home with us.",
+        "name": "Ibu Ratna",
+        "role": "Teacher, school group from Klaten",
+        "dummy": true
+      },
+      {
+        "quote": "The natural dye cloth is soft and the motif is neat. Ordered on WhatsApp and it arrived safely in Jakarta.",
+        "name": "Dimas Prasetyo",
+        "role": "Customer, Jakarta",
+        "dummy": true
+      },
+      {
+        "quote": "The village is calm and welcoming. A short tour, yet we finally understood how long one piece of batik tulis takes.",
+        "name": "Anna Keller",
+        "role": "Visitor, Germany",
+        "dummy": true
+      }
+    ]
+  },
+  "visit": {
+    "h2": "Come and visit Giriloyo Batik Village",
+    "body": "Shop, learn, and get closer to the heritage of Yogyakarta's batik tulis.",
+    "cta": "View location on map",
+    "contact": "Contact us",
+    "hoursLabel": "Open daily",
+    "hoursTime": "08.00–16.00 WIB"
+  },
+  "footer": {
+    "tagline": "Batik Tulis Giriloyo",
+    "copy": "© {year} Batik Giriloyo / Paguyuban Batik Tulis Giriloyo"
+  },
+  "common": {
+    "menu": "Open menu",
+    "closeMenu": "Close menu",
+    "next": "Next products",
+    "readStory": "Read story",
+    "language": "Choose language",
+    "productsNav": "Product list",
+    "waProduct": "Hello, I am interested in the {name} motif batik tulis. Is it still available?",
+    "waTour": "Hello, I would like a quote for a batik tour package.",
+    "waGeneral": "Hello, I have a question about Batik Giriloyo.",
+    "skip": "Skip to content",
+    "mainNav": "Main navigation",
+    "footerNav": "Footer navigation",
+    "waVenue": "Hello, I would like to ask about hiring a venue at Giriloyo Batik Village for an event.",
+    "waTier": "Hello, I would like to book the {name} batik workshop package."
+  },
+  "meta": {
+    "homeTitle": "Batik Giriloyo | Authentic batik tulis from Giriloyo Batik Village",
+    "homeDesc": "Shop batik cloth drawn by hand in the style of the Mataram court, or learn to canting directly with the artisans of Giriloyo.",
+    "productTitle": "Batik tulis collection | Batik Giriloyo",
+    "productDesc": "Motifs from the Yogyakarta and Solo courts, in natural and synthetic dyes, made by selected artisans in Giriloyo.",
+    "storiesTitle": "Stories from Giriloyo | Batik Giriloyo",
+    "storiesDesc": "Stories about batik tulis, the artisans, and life in Giriloyo Batik Village.",
+    "toursTitle": "Batik workshop packages | Batik Giriloyo",
+    "toursDesc": "Learn to canting with the artisans of Giriloyo. Private, couple, family and group packages.",
+    "venueTitle": "Venue hire for events | Batik Giriloyo",
+    "venueDesc": "The joglo and grounds of Giriloyo Batik Village for weddings, cultural events and community gatherings."
+  },
+  "alt": {
+    "hero": "Batik artisan in a hijab drawing wax onto cloth in a joglo",
+    "intro1": "Stack of folded batik tulis cloth",
+    "intro2": "Participants learning batik with an artisan",
+    "tour": "The joglo where batik workshops take place",
+    "steps": [
+      "Hand drawing wax onto cloth",
+      "Cloth dipped into blue dye",
+      "Cloth boiled and washed in a water tub",
+      "Batik cloth drying in the yard"
+    ],
+    "visit": "Joglo and yard in Giriloyo Batik Village",
+    "product": "Batik tulis cloth, {name} motif"
+  },
+  "pagination": {
+    "label": "Story pages",
+    "prev": "Previous",
+    "next": "Next",
+    "page": "Page {n}",
+    "summary": "Showing {from}–{to} of {total} stories"
+  },
+  "tourPage": {
+    "h1": "Choose how you learn batik in Giriloyo",
+    "desc": "Every package includes an artisan guide, mori cloth, wax and dye. You may take your work home.",
+    "tiersTitle": "Packages and prices",
+    "onRequest": "Contact us",
+    "ask": "Book this package",
+    "estimateLabel": "Participants",
+    "estimate": "{people} people: {total} (± {each} per person)",
+    "groupNote": "Groups are priced per package of 5 people. With fewer than 5, the package fee is split among those attending.",
+    "addonsTitle": "Group add-ons",
+    "addonsDesc": "For schools and institutions, packages can include food.",
+    "addons": [
+      {
+        "name": "Base Package",
+        "body": "Full workshop, materials and guidance."
+      },
+      {
+        "name": "Snack Package",
+        "body": "Adds traditional snacks during the workshop."
+      },
+      {
+        "name": "Lunch Package",
+        "body": "Adds a traditional lunch, such as Pecel Kembang Turi."
+      }
+    ],
+    "stepsTitle": "What you will do",
+    "faqTitle": "Common questions",
+    "faq": [
+      {
+        "q": "How long is the workshop?",
+        "a": "About 2–4 hours, depending on the package and group size."
+      },
+      {
+        "q": "Do I need to book?",
+        "a": "Yes. Message us on WhatsApp to choose a date and time."
+      },
+      {
+        "q": "What should I bring?",
+        "a": "Just wear comfortable clothes. We prepare all the materials."
+      }
+    ],
+    "ctaTitle": "Ready to learn batik?",
+    "ctaBody": "Send a message with the package, date and number of people. We will help set the schedule.",
+    "dummy": true
+  },
+  "gallery": {
+    "h2": "Life in Giriloyo Batik Village",
+    "desc": "The artisans, the cloth, and the joglo where we work and learn every day.",
+    "open": "Enlarge photo: {alt}",
+    "dialog": "Photo gallery",
+    "close": "Close",
+    "prev": "Previous photo",
+    "next": "Next photo",
+    "counter": "{n} of {total}",
+    "dummy": true
+  },
+  "venue": {
+    "h2": "Not sure where to hold your event? Everything is right here",
+    "body": "Vows in the joglo pavilion, a meeting or reception in the indoor hall for up to 100 participants, and comfortable parking for guests. Toilets and a prayer room are on site. No need to hire anywhere else.",
+    "chips": [
+      "Weddings",
+      "Cultural events",
+      "Community & corporate"
+    ],
+    "cta": "Contact our PIC on WhatsApp",
+    "more": "See facilities",
+    "h1": "A complete event venue in one place at Giriloyo Batik Village",
+    "desc": "From the joglo pavilion to an indoor meeting hall for 100 participants, with toilets, a prayer room and parking.",
+    "eventsTitle": "Facilities for every stage of your event",
+    "events": [
+      {
+        "name": "Weddings & akad",
+        "body": "Vows in the joglo pavilion, the reception in the meeting hall, and parking for guests."
+      },
+      {
+        "name": "Cultural events",
+        "body": "The joglo pavilion for performances and gamelan, the yard for a batik exhibition."
+      },
+      {
+        "name": "Gatherings & workshops",
+        "body": "An indoor meeting hall for 100 participants, which can include a batik workshop."
+      },
+      {
+        "name": "Photo & prewedding",
+        "body": "The joglo pavilion, batik cloth and the garden as a photo backdrop."
+      }
+    ],
+    "highlightsTitle": "Key facilities",
+    "facilitiesTitle": "Everything your event needs",
+    "photosTitle": "See the facilities",
+    "photosDesc": "The pavilion, yard, prayer room, toilets and parking you can use.",
+    "photosSoon": "Photo coming soon",
+    "facilities": [
+      {
+        "name": "Joglo pavilion",
+        "body": "Timber-roofed area for the main event."
+      },
+      {
+        "name": "Meeting hall",
+        "body": "An indoor venue for up to 100 participants, comfortable in rain or heat."
+      },
+      {
+        "name": "Yard & garden",
+        "body": "Open space for tents, buffets or photos."
+      },
+      {
+        "name": "Parking",
+        "body": "Space for cars, motorbikes and group buses, close to the meeting hall."
+      },
+      {
+        "name": "Toilets",
+        "body": "Clean toilets for guests."
+      },
+      {
+        "name": "Prayer room",
+        "body": "A comfortable place of worship for guests."
+      },
+      {
+        "name": "Power & sound",
+        "body": "Power supply for sound systems and lighting."
+      },
+      {
+        "name": "Catering area",
+        "body": "Prep space for the caterer of your choice."
+      },
+      {
+        "name": "Batik workshop",
+        "body": "Optional: a batik activity for guests."
+      }
+    ],
+    "infoTitle": "Hire details",
+    "info": [
+      {
+        "label": "Capacity",
+        "value": "Indoor for up to 100 participants"
+      },
+      {
+        "label": "Time",
+        "value": "Morning, afternoon or evening by arrangement"
+      },
+      {
+        "label": "Price",
+        "value": "Contact our PIC for a quote"
+      }
+    ],
+    "stepsTitle": "How to book",
+    "steps": [
+      {
+        "title": "Contact our PIC",
+        "body": "Tell us the type of event, the date and the expected number of guests."
+      },
+      {
+        "title": "Site visit",
+        "body": "Come and see the place and talk through what the event needs."
+      },
+      {
+        "title": "Confirm",
+        "body": "Agree on the quote, and we lock in your date."
+      }
+    ],
+    "ctaTitle": "Every facility is ready, check your date",
+    "ctaBody": "Our PIC will match the pavilion, hall and other services to what your event needs.",
+    "call": "Call our PIC",
+    "dummy": true
+  }
+}

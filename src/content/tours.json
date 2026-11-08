@@ -1,0 +1,90 @@
+[
+  {
+    "id": "privat",
+    "price": 350000,
+    "image": "bg-009",
+    "dummy": false,
+    "i18n": {
+      "id": {
+        "name": "Personal / Privat",
+        "unit": "total untuk 1 orang",
+        "capacity": "1 peserta",
+        "audience": "Wisatawan solo yang ingin belajar 1-on-1 langsung dari pengrajin.",
+        "includes": ["Pendampingan pribadi oleh pengrajin", "Kain mori, malam, dan pewarna", "Hasil karya dibawa pulang"]
+      },
+      "en": {
+        "name": "Personal / Private",
+        "unit": "total for 1 person",
+        "capacity": "1 participant",
+        "audience": "Solo travellers who want 1-on-1 tutoring straight from an artisan.",
+        "includes": ["Personal guidance from an artisan", "Mori cloth, wax and dye", "Take your work home"]
+      }
+    }
+  },
+  {
+    "id": "pasangan",
+    "price": null,
+    "image": "bg-003",
+    "dummy": true,
+    "i18n": {
+      "id": {
+        "name": "Pasangan",
+        "unit": "dihitung per 2 orang",
+        "capacity": "2 peserta",
+        "audience": "Pasangan yang ingin menikmati waktu berkualitas sambil mengenal budaya.",
+        "includes": ["Satu meja kerja untuk berdua", "Kain mori, malam, dan pewarna", "Hasil karya dibawa pulang"]
+      },
+      "en": {
+        "name": "Couple",
+        "unit": "priced per 2 people",
+        "capacity": "2 participants",
+        "audience": "Couples looking for cultural quality time together.",
+        "includes": ["One shared workbench", "Mori cloth, wax and dye", "Take your work home"]
+      }
+    }
+  },
+  {
+    "id": "keluarga",
+    "price": null,
+    "image": "bg-001",
+    "dummy": true,
+    "i18n": {
+      "id": {
+        "name": "Keluarga",
+        "unit": "per slot keluarga",
+        "capacity": "Maks. 5 orang per slot",
+        "audience": "Keluarga kecil yang sedang berlibur di Yogyakarta.",
+        "includes": ["Pendamping untuk satu keluarga", "Kain mori, malam, dan pewarna", "Ramah anak"]
+      },
+      "en": {
+        "name": "Family",
+        "unit": "per family slot",
+        "capacity": "Max. 5 people per slot",
+        "audience": "Small families on holiday in Yogyakarta.",
+        "includes": ["One guide for the family", "Mori cloth, wax and dye", "Child friendly"]
+      }
+    }
+  },
+  {
+    "id": "rombongan",
+    "price": 250000,
+    "image": "bg-008",
+    "dummy": false,
+    "i18n": {
+      "id": {
+        "name": "Rombongan",
+        "unit": "per paket (min. 5 orang)",
+        "capacity": "Kelipatan 5 orang, hingga 500 peserta",
+        "audience": "Teman, kunjungan sekolah, komunitas, dan acara kantor.",
+        "includes": ["Workshop lengkap dengan pemandu", "Kain mori, malam, dan pewarna", "Bisa ditambah snack atau makan siang"]
+      },
+      "en": {
+        "name": "Group",
+        "unit": "per package (min. 5 people)",
+        "capacity": "Blocks of 5 people, up to 500 participants",
+        "audience": "Friends, school trips, communities and corporate events.",
+        "includes": ["Full guided workshop", "Mori cloth, wax and dye", "Add snacks or lunch"]
+      }
+    }
+  }
+]

@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+/* Colours from docs/design/documentation/UI_Color_Tokens_Estimated.csv */
+@theme {
+  --color-forest: #033c28;
+  --color-forest-deep: #072c20;
+  --color-forest-footer: #041c15;
+  --color-ivory: #f6f4ec;
+  --color-ivory-alt: #efebe2;
+  --color-paper: #fcfbf8;
+  --color-card: #f9f8f4;
+  --color-gold: #e8b888;
+  --color-ochre: #e9aa32;
+  --color-ochre-dark: #a8642a;
+  --color-bronze: #4a3422;
+  --color-sand: #ece5d8;
+  --color-ink: #0b2630;
+  --color-muted: #4a5a5f;
+  --color-line: #9baeb0;
+
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+
+  --container-site: 85rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ivory font-sans text-ink antialiased;
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "kern", "liga";
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif tracking-[-0.015em];
+    font-optical-sizing: auto;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  /* Clears the sticky header (utility bar + nav). */
+  [id] {
+    scroll-margin-top: 7rem;
+  }
+  @media (min-width: 64rem) {
+    [id] {
+      scroll-margin-top: 7.5rem;
+    }
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ochre);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-site px-4 sm:px-6 lg:px-8;
+  }
+  /* Vertical rhythm shared by every full-width section. */
+  .section {
+    @apply py-16 sm:py-20 xl:py-24;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-xs font-bold tracking-[0.2em] uppercase text-ochre-dark;
+  }
+  .h2 {
+    @apply font-serif text-[2rem] leading-[1.1] font-semibold sm:text-[2.5rem] xl:text-[3.25rem] xl:leading-[1.05];
+  }
+  .lead {
+    @apply text-base leading-[1.7] text-muted xl:text-[1.0625rem];
+  }
+  .h3-card {
+    @apply font-serif text-xl leading-snug font-semibold tracking-[-0.01em];
+  }
+  .body-sm {
+    @apply text-[0.9375rem] leading-[1.65] text-muted;
+  }
+  /* Light cards: hairline ring plus a soft, low shadow instead of a grey blur. */
+  .card-surface {
+    @apply rounded-2xl bg-card ring-1 ring-ink/[0.06] shadow-[0_1px_2px_rgba(11,38,48,0.04),0_12px_32px_-16px_rgba(11,38,48,0.18)];
+  }
+}
+
+
+/*
+ * Photo edges dissolve into the section behind them with masks instead of
+ * colour overlays, so the blend matches whatever background sits underneath.
+ * Stops are eased (not linear) to avoid a visible band where the fade ends.
+ */
+@utility fade-photo-hero {
+  mask-image:
+    linear-gradient(to right, transparent 0%, rgb(0 0 0 / 0.2) 10%, rgb(0 0 0 / 0.6) 22%, rgb(0 0 0 / 0.9) 34%, #000 44%),
+    linear-gradient(to top, transparent 0%, rgb(0 0 0 / 0.6) 6%, #000 14%);
+  mask-composite: intersect;
+  -webkit-mask-composite: source-in;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

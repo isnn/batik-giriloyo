@@ -1,0 +1,371 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "collection": "Koleksi",
+    "tours": "Paket Wisata",
+    "order": "Cara Order",
+    "contact": "Kontak",
+    "more": "Lainnya",
+    "stories": "Cerita",
+    "gallery": "Galeri",
+    "testimonials": "Testimoni",
+    "venue": "Fasilitas",
+    "cta": "Chat WhatsApp"
+  },
+  "util": {
+    "open": "Buka setiap hari"
+  },
+  "hero": {
+    "eyebrow": "SENTRA BATIK TULIS · IMOGIRI, BANTUL",
+    "h1": "Batik tulis asli, ditulis tangan di kampungnya sendiri.",
+    "body": "Belanja kain batik tulis khas keraton Mataram, atau belajar mencanting langsung bersama para pengrajin Giriloyo.",
+    "cta1": "Lihat koleksi",
+    "cta2": "Ikut paket wisata",
+    "fact1": "Galeri buka setiap hari 08.00–16.00 WIB",
+    "fact2": "Jl. Imogiri Timur km 14",
+    "fact3": "Hingga 500 peserta, tanpa batas minimal"
+  },
+  "intro": {
+    "cards": [
+      {
+        "title": "Belanja batik",
+        "body": "Kain batik tulis warna alam dan warna sintetis. Datang ke galeri atau order lewat WhatsApp.",
+        "link": "Lihat koleksi"
+      },
+      {
+        "title": "Belajar membatik",
+        "body": "Mencanting di atas kain mori, mewarnai, lalu bawa pulang karya Anda. Untuk umum, sekolah, kampus, dan rombongan.",
+        "link": "Lihat paket wisata"
+      }
+    ]
+  },
+  "collection": {
+    "h2": "Batik tulis pilihan pengrajin",
+    "desc": "Motif khas keraton Yogyakarta dan Solo, dengan pewarnaan alam maupun sintetis, yang dibuat oleh pengrajin pilihan di Giriloyo.",
+    "filter": {
+      "all": "Semua",
+      "alami": "Warna alami",
+      "sintetis": "Warna sintetis"
+    },
+    "badge": {
+      "alami": "WARNA ALAMI",
+      "sintetis": "WARNA SINTETIS"
+    },
+    "meta": "Batik tulis · 200 x 110 cm",
+    "ask": "Tanya via WhatsApp",
+    "all": "Lihat semua koleksi",
+    "empty": "Belum ada produk",
+    "motif": "Motif {name}"
+  },
+  "tour": {
+    "h2": "Belajar mencanting di joglo yang sejuk dan asri.",
+    "desc": "Didampingi pemandu dari kampung. Solo, mencanting sendiri selembar kain mori kecil lalu memprosesnya sampai jadi. Hasilnya boleh dibawa pulang.",
+    "meta1": "Hingga 500 peserta, tanpa batas minimal",
+    "meta2": "Durasi fleksibel (2–4 jam)",
+    "steps": [
+      {
+        "title": "Canthing",
+        "body": "Menorehkan malam pada kain mori."
+      },
+      {
+        "title": "Mewarnai",
+        "body": "Merendam kain dalam bahan pewarna."
+      },
+      {
+        "title": "Merebus & mencuci",
+        "body": "Malam dilepas, warna dikunci."
+      },
+      {
+        "title": "Mbabar",
+        "body": "Dijemur dan dianginkan sampai kering."
+      }
+    ],
+    "cta": "Minta penawaran",
+    "all": "Lihat semua paket"
+  },
+  "order": {
+    "h2": "Tiga langkah sampai batik di rumah",
+    "steps": [
+      {
+        "num": "01",
+        "title": "Pilih kain",
+        "body": "Lihat koleksi dan catat motif yang Anda suka."
+      },
+      {
+        "num": "02",
+        "title": "Chat & transfer",
+        "body": "Kirim pesan ke WhatsApp dengan alamat lengkap, transfer, lalu konfirmasi pembayaran."
+      },
+      {
+        "num": "03",
+        "title": "Kirim & lacak",
+        "body": "Batik dikirim lewat JNE, Tiki, atau POS. Nomor resi bisa dilacak dari situs ini."
+      }
+    ],
+    "cta": "Panduan order lengkap",
+    "hintTitle": "Lebih suka datang langsung?",
+    "hintBody": "Galeri buka setiap hari, 08.00–16.00 WIB."
+  },
+  "stories": {
+    "h2": "Dari kampung batik Giriloyo",
+    "all": "Lihat semua cerita",
+    "archiveDesc": "Cerita tentang batik tulis, para pengrajin, dan kehidupan sehari-hari di Kampung Batik Giriloyo.",
+    "back": "Kembali ke semua cerita",
+    "prev": "Cerita sebelumnya",
+    "next": "Cerita berikutnya",
+    "sample": "Isi cerita ini masih contoh dan akan diganti dengan tulisan asli.",
+    "ctaTitle": "Ingin melihat langsung?",
+    "ctaBody": "Datang ke Giriloyo dan belajar mencanting bersama para pengrajin.",
+    "ctaButton": "Lihat paket wisata",
+    "dummy": true
+  },
+  "testimonials": {
+    "h2": "Kata mereka yang sudah berkunjung",
+    "items": [
+      {
+        "quote": "Para murid belajar mencanting langsung dari pengrajinnya. Sabar sekali mendampingi, dan kainnya bisa dibawa pulang.",
+        "name": "Ibu Ratna",
+        "role": "Guru, rombongan sekolah dari Klaten",
+        "dummy": true
+      },
+      {
+        "quote": "Kain warna alaminya halus dan motifnya rapi. Pesan lewat WhatsApp, dikirim dengan aman sampai Jakarta.",
+        "name": "Dimas Prasetyo",
+        "role": "Pembeli, Jakarta",
+        "dummy": true
+      },
+      {
+        "quote": "Suasana kampungnya tenang dan ramah. Tur singkat tapi kami jadi paham betapa panjang proses satu lembar batik tulis.",
+        "name": "Anna Keller",
+        "role": "Wisatawan, Jerman",
+        "dummy": true
+      }
+    ]
+  },
+  "visit": {
+    "h2": "Mari berkunjung ke Kampung Batik Giriloyo",
+    "body": "Belanja, belajar, dan mengenal lebih dekat warisan batik tulis Yogyakarta.",
+    "cta": "Lihat lokasi di peta",
+    "contact": "Hubungi kami",
+    "hoursLabel": "Buka setiap hari",
+    "hoursTime": "08.00–16.00 WIB"
+  },
+  "footer": {
+    "tagline": "Batik Tulis Giriloyo",
+    "copy": "© {year} Batik Giriloyo / Paguyuban Batik Tulis Giriloyo"
+  },
+  "common": {
+    "menu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "next": "Produk berikutnya",
+    "readStory": "Baca cerita",
+    "language": "Pilih bahasa",
+    "productsNav": "Daftar produk",
+    "waProduct": "Halo, saya tertarik dengan batik tulis Motif {name}. Apakah masih tersedia?",
+    "waTour": "Halo, saya ingin minta penawaran paket wisata membatik.",
+    "waGeneral": "Halo, saya ingin bertanya tentang Batik Giriloyo.",
+    "skip": "Lewati ke konten",
+    "mainNav": "Navigasi utama",
+    "footerNav": "Navigasi footer",
+    "waVenue": "Halo, saya ingin bertanya tentang sewa tempat di Kampung Batik Giriloyo untuk acara.",
+    "waTier": "Halo, saya ingin memesan paket wisata membatik {name}."
+  },
+  "meta": {
+    "homeTitle": "Batik Giriloyo | Batik tulis asli dari Kampung Batik Giriloyo",
+    "homeDesc": "Belanja kain batik tulis khas keraton Mataram, atau belajar mencanting langsung bersama para pengrajin Giriloyo.",
+    "productTitle": "Koleksi batik tulis | Batik Giriloyo",
+    "productDesc": "Motif khas keraton Yogyakarta dan Solo, dengan pewarnaan alam maupun sintetis, yang dibuat oleh pengrajin pilihan di Giriloyo.",
+    "storiesTitle": "Cerita dari Giriloyo | Batik Giriloyo",
+    "storiesDesc": "Kumpulan cerita tentang batik tulis, pengrajin, dan kehidupan di Kampung Batik Giriloyo.",
+    "toursTitle": "Paket wisata membatik | Batik Giriloyo",
+    "toursDesc": "Belajar mencanting langsung bersama pengrajin Giriloyo. Paket privat, pasangan, keluarga, dan rombongan.",
+    "venueTitle": "Sewa tempat untuk acara | Batik Giriloyo",
+    "venueDesc": "Joglo dan halaman Kampung Batik Giriloyo untuk pernikahan, acara budaya, dan pertemuan komunitas."
+  },
+  "alt": {
+    "hero": "Pembatik berhijab mencanting kain batik di joglo",
+    "intro1": "Tumpukan kain batik tulis terlipat",
+    "intro2": "Peserta belajar membatik bersama pengrajin",
+    "tour": "Suasana joglo tempat belajar membatik",
+    "steps": [
+      "Tangan mencanting malam pada kain",
+      "Kain dicelup ke dalam pewarna biru",
+      "Kain direbus dan dicuci di bak air",
+      "Kain batik dijemur di halaman"
+    ],
+    "visit": "Joglo dan halaman di Kampung Batik Giriloyo",
+    "product": "Kain batik tulis Motif {name}"
+  },
+  "pagination": {
+    "label": "Halaman cerita",
+    "prev": "Sebelumnya",
+    "next": "Berikutnya",
+    "page": "Halaman {n}",
+    "summary": "Menampilkan {from}–{to} dari {total} cerita"
+  },
+  "tourPage": {
+    "h1": "Pilih cara belajar membatik di Giriloyo",
+    "desc": "Semua paket termasuk pendampingan pengrajin, kain mori, malam, dan pewarna. Hasil karya boleh dibawa pulang.",
+    "tiersTitle": "Paket dan harga",
+    "onRequest": "Hubungi kami",
+    "ask": "Pesan paket ini",
+    "estimateLabel": "Jumlah peserta",
+    "estimate": "{people} orang: {total} (± {each} per orang)",
+    "groupNote": "Rombongan dihitung per paket 5 orang. Bila peserta kurang dari 5, biaya paket dibagi rata di antara yang hadir.",
+    "addonsTitle": "Tambahan untuk rombongan",
+    "addonsDesc": "Untuk sekolah dan instansi, paket bisa ditambah konsumsi.",
+    "addons": [
+      {
+        "name": "Paket Dasar",
+        "body": "Workshop lengkap, bahan, dan pendampingan."
+      },
+      {
+        "name": "Paket Snack",
+        "body": "Ditambah jajanan tradisional selama workshop."
+      },
+      {
+        "name": "Paket Makan Siang",
+        "body": "Ditambah makan siang tradisional, seperti Pecel Kembang Turi."
+      }
+    ],
+    "stepsTitle": "Yang akan Anda lakukan",
+    "faqTitle": "Pertanyaan umum",
+    "faq": [
+      {
+        "q": "Berapa lama workshop berlangsung?",
+        "a": "Sekitar 2–4 jam, tergantung paket dan jumlah peserta."
+      },
+      {
+        "q": "Apakah perlu pesan dulu?",
+        "a": "Ya. Hubungi kami lewat WhatsApp untuk memilih tanggal dan jam."
+      },
+      {
+        "q": "Apa yang perlu dibawa?",
+        "a": "Cukup datang dengan pakaian nyaman. Semua bahan sudah kami siapkan."
+      }
+    ],
+    "ctaTitle": "Siap belajar membatik?",
+    "ctaBody": "Kirim pesan, sebutkan paket, tanggal, dan jumlah peserta. Kami bantu atur jadwalnya.",
+    "dummy": true
+  },
+  "gallery": {
+    "h2": "Suasana di Kampung Batik Giriloyo",
+    "desc": "Pengrajin, kain, dan joglo tempat kami bekerja dan belajar setiap hari.",
+    "open": "Perbesar foto: {alt}",
+    "dialog": "Galeri foto",
+    "close": "Tutup",
+    "prev": "Foto sebelumnya",
+    "next": "Foto berikutnya",
+    "counter": "{n} dari {total}",
+    "dummy": true
+  },
+  "venue": {
+    "h2": "Bingung cari tempat untuk acara? Semuanya ada di sini",
+    "body": "Akad di pendopo joglo, rapat atau resepsi di gedung pertemuan indoor hingga 100 peserta, tamu parkir dengan nyaman. Toilet dan musala tersedia. Tidak perlu sewa tempat lain.",
+    "chips": [
+      "Pernikahan",
+      "Acara budaya",
+      "Komunitas & kantor"
+    ],
+    "cta": "Hubungi PIC via WhatsApp",
+    "more": "Lihat fasilitas",
+    "h1": "Tempat acara lengkap dalam satu lokasi di Kampung Batik Giriloyo",
+    "desc": "Dari pendopo joglo ke gedung pertemuan indoor untuk 100 peserta, lengkap dengan toilet, musala, dan area parkir.",
+    "eventsTitle": "Fasilitas untuk setiap tahap acara",
+    "events": [
+      {
+        "name": "Pernikahan & akad",
+        "body": "Akad di pendopo joglo, resepsi di gedung pertemuan, dan area parkir untuk tamu."
+      },
+      {
+        "name": "Acara budaya",
+        "body": "Pendopo joglo untuk pentas dan karawitan, halaman untuk pameran batik."
+      },
+      {
+        "name": "Gathering & workshop",
+        "body": "Gedung pertemuan indoor untuk 100 peserta, bisa digabung workshop membatik."
+      },
+      {
+        "name": "Foto & prewedding",
+        "body": "Pendopo joglo, kain batik, dan taman sebagai latar foto."
+      }
+    ],
+    "highlightsTitle": "Fasilitas unggulan",
+    "facilitiesTitle": "Semua yang acara Anda butuhkan",
+    "photosTitle": "Lihat fasilitasnya",
+    "photosDesc": "Pendopo, halaman, musala, toilet, dan area parkir yang bisa Anda gunakan.",
+    "photosSoon": "Foto segera tersedia",
+    "facilities": [
+      {
+        "name": "Pendopo joglo",
+        "body": "Area beratap kayu untuk acara utama."
+      },
+      {
+        "name": "Gedung pertemuan",
+        "body": "Tempat indoor untuk hingga 100 peserta, nyaman saat hujan maupun panas."
+      },
+      {
+        "name": "Halaman & taman",
+        "body": "Area terbuka untuk tenda, prasmanan, atau foto."
+      },
+      {
+        "name": "Area parkir",
+        "body": "Parkir mobil, motor, dan bus rombongan, dekat gedung pertemuan."
+      },
+      {
+        "name": "Toilet",
+        "body": "Toilet bersih untuk tamu."
+      },
+      {
+        "name": "Musala",
+        "body": "Tempat ibadah yang nyaman untuk tamu."
+      },
+      {
+        "name": "Listrik & sound",
+        "body": "Daya listrik untuk sound system dan lampu."
+      },
+      {
+        "name": "Area katering",
+        "body": "Ruang persiapan untuk katering pilihan Anda."
+      },
+      {
+        "name": "Workshop batik",
+        "body": "Opsional: kegiatan membatik untuk tamu."
+      }
+    ],
+    "infoTitle": "Informasi sewa",
+    "info": [
+      {
+        "label": "Kapasitas",
+        "value": "Indoor hingga 100 peserta"
+      },
+      {
+        "label": "Waktu",
+        "value": "Pagi, siang, atau malam sesuai kesepakatan"
+      },
+      {
+        "label": "Harga",
+        "value": "Hubungi PIC untuk penawaran"
+      }
+    ],
+    "stepsTitle": "Cara memesan",
+    "steps": [
+      {
+        "title": "Hubungi PIC",
+        "body": "Ceritakan jenis acara, tanggal, dan perkiraan jumlah tamu."
+      },
+      {
+        "title": "Survei lokasi",
+        "body": "Datang melihat tempat dan diskusikan kebutuhan acara."
+      },
+      {
+        "title": "Konfirmasi",
+        "body": "Sepakati penawaran, lalu tanggal Anda kami kunci."
+      }
+    ],
+    "ctaTitle": "Semua fasilitas sudah siap, cek tanggal acara Anda",
+    "ctaBody": "PIC kami membantu menyesuaikan pendopo, gedung, dan layanan lain dengan kebutuhan acara Anda.",
+    "call": "Telepon PIC",
+    "dummy": true
+  }
+}
