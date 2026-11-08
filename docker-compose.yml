@@ -1,0 +1,39 @@
+name: batik-giriloyo
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: batik-giriloyo-web:latest
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    expose:
+      - '8080'
+    healthcheck:
+      test: ['CMD-SHELL', 'wget -q -O /dev/null http://127.0.0.1:8080/healthz || exit 1']
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 10s
+    networks:
+      - proxy
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=proxy
+      - traefik.http.routers.batik-giriloyo.rule=Host(`batikgiriloyo.hokya.dev`)
+      - traefik.http.routers.batik-giriloyo.entrypoints=websecure
+      - traefik.http.routers.batik-giriloyo.tls=true
+      - traefik.http.routers.batik-giriloyo.tls.certresolver=myresolver
+      - traefik.http.routers.batik-giriloyo.service=batik-giriloyo
+      - traefik.http.services.batik-giriloyo.loadbalancer.server.port=8080
+
+networks:
+  proxy:
+    external: true
