@@ -51,7 +51,7 @@
     ],
     "dimensions": "200 x 110 cm",
     "price": 900000,
-    "image": "bg-004",
+    "image": "motif-sidomukti",
     "dummy": true
   },
   {
@@ -62,7 +62,7 @@
     ],
     "dimensions": "200 x 110 cm",
     "price": 950000,
-    "image": "bg-005",
+    "image": "motif-sekar-jagad",
     "dummy": true
   },
   {
@@ -73,7 +73,7 @@
     ],
     "dimensions": "200 x 110 cm",
     "price": 780000,
-    "image": "bg-006",
+    "image": "motif-sidoasih",
     "dummy": true
   },
   {
@@ -84,7 +84,7 @@
     ],
     "dimensions": "200 x 110 cm",
     "price": 820000,
-    "image": "bg-007",
+    "image": "motif-gringsing",
     "dummy": true
   }
 ]

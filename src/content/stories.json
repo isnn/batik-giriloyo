@@ -366,7 +366,7 @@
   {
     "slug": "generasi-muda",
     "date": "2023-09-21",
-    "image": "bg-001",
+    "image": "story-generasi-muda",
     "featured": false,
     "dummy": true,
     "bodyDummy": true,
@@ -394,7 +394,7 @@
   {
     "slug": "pasar-batik",
     "date": "2023-07-10",
-    "image": "bg-002",
+    "image": "story-pasar-batik",
     "featured": false,
     "dummy": true,
     "bodyDummy": true,
@@ -422,7 +422,7 @@
   {
     "slug": "kampung-wisata",
     "date": "2023-04-28",
-    "image": "bg-016",
+    "image": "visit-gerbang",
     "featured": false,
     "dummy": true,
     "bodyDummy": true,
@@ -758,7 +758,7 @@
   {
     "slug": "generasi-muda-2",
     "date": "2020-12-03",
-    "image": "bg-001",
+    "image": "story-generasi-muda",
     "featured": false,
     "dummy": true,
     "bodyDummy": true,
@@ -786,7 +786,7 @@
   {
     "slug": "pasar-batik-2",
     "date": "2020-09-21",
-    "image": "bg-002",
+    "image": "story-pasar-batik",
     "featured": false,
     "dummy": true,
     "bodyDummy": true,
@@ -814,7 +814,7 @@
   {
     "slug": "kampung-wisata-2",
     "date": "2020-07-10",
-    "image": "bg-016",
+    "image": "visit-gerbang",
     "featured": false,
     "dummy": true,
     "bodyDummy": true,
@@ -1150,7 +1150,7 @@
   {
     "slug": "generasi-muda-3",
     "date": "2018-02-15",
-    "image": "bg-001",
+    "image": "story-generasi-muda",
     "featured": false,
     "dummy": true,
     "bodyDummy": true,
@@ -1178,7 +1178,7 @@
   {
     "slug": "pasar-batik-3",
     "date": "2017-12-04",
-    "image": "bg-002",
+    "image": "story-pasar-batik",
     "featured": false,
     "dummy": true,
     "bodyDummy": true,
@@ -1206,7 +1206,7 @@
   {
     "slug": "kampung-wisata-3",
     "date": "2017-09-22",
-    "image": "bg-016",
+    "image": "visit-gerbang",
     "featured": false,
     "dummy": true,
     "bodyDummy": true,

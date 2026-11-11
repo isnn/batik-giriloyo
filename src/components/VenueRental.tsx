@@ -39,8 +39,8 @@ export default function VenueRental() {
             loading="lazy"
             className="row-span-2 aspect-[3/4] size-full rounded-2xl object-cover lg:aspect-auto"
           />
-          <img src={image('bg-008')} alt={t.alt.tour} loading="lazy" className="aspect-square size-full rounded-2xl object-cover" />
-          <img src={image('bg-003')} alt={t.alt.intro2} loading="lazy" className="aspect-square size-full rounded-2xl object-cover" />
+          <img src={image('venue-gedung')} alt={t.venue.facilities[1].name} loading="lazy" className="aspect-square size-full rounded-2xl object-cover" />
+          <img src={image('venue-parkir')} alt={t.venue.facilities[3].name} loading="lazy" className="aspect-square size-full rounded-2xl object-cover" />
         </div>
         <div className="lg:col-span-2">
           <h3 className="eyebrow text-ochre">{t.venue.highlightsTitle}</h3>

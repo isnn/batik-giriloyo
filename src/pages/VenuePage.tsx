@@ -19,7 +19,7 @@ export default function VenuePage() {
       <Header active="more" />
       <main className="bg-ivory">
         <section className="relative overflow-hidden bg-forest-deep text-paper">
-          <img src={image('bg-016')} alt={t.alt.visit} className="absolute inset-0 size-full object-cover" />
+          <img src={image('venue-joglo')} alt={t.alt.visit} className="absolute inset-0 size-full object-cover" />
           <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(90deg,rgb(7_44_32/0.95)_0%,rgb(7_44_32/0.82)_50%,rgb(7_44_32/0.4)_100%)]" />
           <div className="container-site relative py-16 lg:py-28">
             <h1 className="max-w-3xl text-[2.25rem] leading-[1.08] font-semibold sm:text-5xl xl:text-[3.5rem]">{t.venue.h1}</h1>

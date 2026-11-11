@@ -24,7 +24,7 @@
   {
     "id": "pasangan",
     "price": null,
-    "image": "bg-003",
+    "image": "tour-pasangan",
     "dummy": true,
     "i18n": {
       "id": {
@@ -46,7 +46,7 @@
   {
     "id": "keluarga",
     "price": null,
-    "image": "bg-001",
+    "image": "tour-keluarga",
     "dummy": true,
     "i18n": {
       "id": {
