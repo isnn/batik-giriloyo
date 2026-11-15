@@ -1,5 +1,5 @@
 import { useContent, useLang } from '../lib/i18n'
-import { image } from '../lib/images'
+import { img } from '../lib/images'
 import { HIGHLIGHTS, FACILITY_ICONS } from '../lib/venue'
 import { waLink } from '../lib/whatsapp'
 import ButtonLink from './ButtonLink'
@@ -34,13 +34,13 @@ export default function VenueRental() {
         </div>
         <div className="grid grid-cols-[3fr_2fr] gap-3">
           <img
-            src={image('bg-016')}
+            {...img('bg-016', '(min-width: 1024px) 30vw, 60vw')}
             alt={t.alt.visit}
             loading="lazy"
             className="row-span-2 aspect-[3/4] size-full rounded-2xl object-cover lg:aspect-auto"
           />
-          <img src={image('venue-gedung')} alt={t.venue.facilities[1].name} loading="lazy" className="aspect-square size-full rounded-2xl object-cover" />
-          <img src={image('venue-parkir')} alt={t.venue.facilities[3].name} loading="lazy" className="aspect-square size-full rounded-2xl object-cover" />
+          <img {...img('venue-gedung', '(min-width: 1024px) 20vw, 40vw')} alt={t.venue.facilities[1].name} loading="lazy" className="aspect-square size-full rounded-2xl object-cover" />
+          <img {...img('venue-parkir', '(min-width: 1024px) 20vw, 40vw')} alt={t.venue.facilities[3].name} loading="lazy" className="aspect-square size-full rounded-2xl object-cover" />
         </div>
         <div className="lg:col-span-2">
           <h3 className="eyebrow text-ochre">{t.venue.highlightsTitle}</h3>

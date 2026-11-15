@@ -152,7 +152,10 @@
   },
   "footer": {
     "tagline": "Batik Tulis Giriloyo",
-    "copy": "© {year} Batik Giriloyo / Paguyuban Batik Tulis Giriloyo"
+    "copy": "© {year} Batik Giriloyo / Paguyuban Batik Tulis Giriloyo",
+    "creditBefore": "Developed with",
+    "creditLove": "love",
+    "creditBy": "by"
   },
   "common": {
     "menu": "Open menu",

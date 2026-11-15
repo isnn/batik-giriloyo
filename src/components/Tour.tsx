@@ -1,16 +1,16 @@
-import { getConfig } from '../content'
 import { useContent, useLang } from '../lib/i18n'
-import { image } from '../lib/images'
+import { img, SIZES } from '../lib/images'
 import ButtonLink from './ButtonLink'
 import { ArrowRight, Clock, Users } from './Icons'
 import Ornament from './Ornament'
 import { STEP_FOCUS, STEP_IMAGES } from '../lib/tourSteps'
+import { waLink } from '../lib/whatsapp'
 
 
 export default function Tour() {
   const t = useContent()
   const lang = useLang()
-  const waHref = `${getConfig().phones[0].waUrl}?text=${encodeURIComponent(t.common.waTour)}`
+  const waHref = waLink(t.common.waTour)
   const meta = [
     { icon: Users, text: t.tour.meta1 },
     { icon: Clock, text: t.tour.meta2 },
@@ -23,7 +23,7 @@ export default function Tour() {
     >
       {/* Desktop: the joglo photo fills the section; scrims keep the text column and step cards readable. */}
       <div className="absolute inset-0 hidden lg:block">
-        <img src={image('bg-008')} alt={t.alt.tour} loading="lazy" className="size-full object-cover" />
+        <img {...img('bg-008', SIZES.full)} alt={t.alt.tour} loading="lazy" className="size-full object-cover" />
         <div
           aria-hidden="true"
           className="absolute inset-0 bg-[linear-gradient(90deg,rgb(7_44_32/0.96)_0%,rgb(7_44_32/0.88)_34%,rgb(7_44_32/0.45)_62%,rgb(7_44_32/0.2)_100%)]"
@@ -64,7 +64,7 @@ export default function Tour() {
         </div>
 
         <img
-          src={image('bg-008')}
+          {...img('bg-008', SIZES.full)}
           alt={t.alt.tour}
           loading="lazy"
           className="mt-10 aspect-[16/9] w-full rounded-xl object-cover lg:hidden"
@@ -76,7 +76,7 @@ export default function Tour() {
               <article className="flex h-full flex-col overflow-hidden rounded-2xl bg-card text-ink shadow-[0_20px_40px_-20px_rgba(0,0,0,0.5)]">
                 <div className="relative">
                   <img
-                    src={image(STEP_IMAGES[i])}
+                    {...img(STEP_IMAGES[i], SIZES.quarter)}
                     alt={t.alt.steps[i]}
                     loading="lazy"
                     className={`aspect-[2.1/1] w-full object-cover ${STEP_FOCUS[i]}`}

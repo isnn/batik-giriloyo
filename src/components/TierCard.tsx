@@ -1,7 +1,7 @@
 import { useId, useState } from 'react'
 import type { TourTier } from '../content'
 import { useContent } from '../lib/i18n'
-import { image } from '../lib/images'
+import { img, SIZES } from '../lib/images'
 import { fill } from '../lib/lang'
 import { formatPrice } from '../lib/products'
 import { GROUP_BLOCK, groupPrice } from '../lib/tours'
@@ -18,7 +18,7 @@ export default function TierCard({ tier }: { tier: TourTier }) {
   const estimate = groupPrice(people)
   return (
     <article className="card-surface flex h-full flex-col overflow-hidden">
-      <img src={image(tier.image)} alt="" loading="lazy" className="aspect-[16/10] w-full object-cover" />
+      <img {...img(tier.image, SIZES.third)} alt="" loading="lazy" className="aspect-[16/10] w-full object-cover" />
       <div className="flex flex-1 flex-col p-6">
         <h3 className="h3-card text-[1.375rem]">{tier.name}</h3>
         <p className="mt-3 font-serif text-2xl font-semibold text-forest">

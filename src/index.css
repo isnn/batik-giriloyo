@@ -11,15 +11,15 @@
   --color-card: #f9f8f4;
   --color-gold: #e8b888;
   --color-ochre: #e9aa32;
-  --color-ochre-dark: #a8642a;
+  --color-ochre-dark: #95561f;
   --color-bronze: #4a3422;
   --color-sand: #ece5d8;
   --color-ink: #0b2630;
   --color-muted: #4a5a5f;
   --color-line: #9baeb0;
 
-  --font-serif: "Fraunces", Georgia, serif;
-  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-serif: "Fraunces Variable", Georgia, serif;
+  --font-sans: "Manrope Variable", system-ui, sans-serif;
 
   --container-site: 85rem;
 }

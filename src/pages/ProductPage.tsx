@@ -31,9 +31,9 @@ export default function ProductPage() {
               aria-live="polite"
               className="mt-10 grid grid-cols-1 gap-5 min-[390px]:grid-cols-2 lg:grid-cols-4"
             >
-              {visible.map((p) => (
+              {visible.map((p, i) => (
                 <li key={p.id}>
-                  <ProductCard product={p} />
+                  <ProductCard product={p} priority={i < 4} headingLevel={2} />
                 </li>
               ))}
             </ul>

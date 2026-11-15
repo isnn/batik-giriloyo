@@ -5,3 +5,6 @@ test-results
 playwright-report
 *.png
 .git
+.env
+.env.*
+docs

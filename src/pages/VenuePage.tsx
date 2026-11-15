@@ -5,7 +5,7 @@ import { Phone } from '../components/Icons'
 import Seo from '../components/Seo'
 import { getConfig } from '../content'
 import { useContent } from '../lib/i18n'
-import { image } from '../lib/images'
+import { img, SIZES } from '../lib/images'
 import { EVENT_IMAGES, FACILITY_ICONS, VENUE_PHOTOS } from '../lib/venue'
 import { waLink } from '../lib/whatsapp'
 
@@ -19,7 +19,7 @@ export default function VenuePage() {
       <Header active="more" />
       <main className="bg-ivory">
         <section className="relative overflow-hidden bg-forest-deep text-paper">
-          <img src={image('venue-joglo')} alt={t.alt.visit} className="absolute inset-0 size-full object-cover" />
+          <img {...img('venue-joglo', SIZES.full)} alt={t.alt.visit} fetchPriority="high" className="absolute inset-0 size-full object-cover" />
           <div aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(90deg,rgb(7_44_32/0.95)_0%,rgb(7_44_32/0.82)_50%,rgb(7_44_32/0.4)_100%)]" />
           <div className="container-site relative py-16 lg:py-28">
             <h1 className="max-w-3xl text-[2.25rem] leading-[1.08] font-semibold sm:text-5xl xl:text-[3.5rem]">{t.venue.h1}</h1>
@@ -83,7 +83,7 @@ export default function VenuePage() {
                     {photo ? (
                       <>
                         <img
-                          src={image(photo)}
+                          {...img(photo, SIZES.half)}
                           alt={name}
                           loading="lazy"
                           className="absolute inset-0 size-full object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105"
@@ -114,7 +114,7 @@ export default function VenuePage() {
           <ul className="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
             {t.venue.events.map((event, i) => (
               <li key={event.name} className="card-surface overflow-hidden">
-                <img src={image(EVENT_IMAGES[i])} alt="" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+                <img {...img(EVENT_IMAGES[i], SIZES.quarter)} alt="" loading="lazy" className="aspect-[4/3] w-full object-cover" />
                 <div className="p-6">
                   <h3 className="h3-card">{event.name}</h3>
                   <p className="body-sm mt-2">{event.body}</p>

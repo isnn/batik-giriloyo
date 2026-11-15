@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { getGallery } from '../content'
 import { useContent, useLang } from '../lib/i18n'
-import { image } from '../lib/images'
+import { img, SIZES } from '../lib/images'
 import { fill } from '../lib/lang'
 import { Expand } from './Icons'
 import Lightbox from './Lightbox'
@@ -37,7 +37,7 @@ export default function Gallery() {
                 className="group relative block size-full overflow-hidden rounded-xl"
               >
                 <img
-                  src={image(photo.image)}
+                  {...img(photo.image, SIZES.half)}
                   alt={photo.alt}
                   loading="lazy"
                   className="size-full object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105"

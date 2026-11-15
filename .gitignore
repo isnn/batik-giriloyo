@@ -1,3 +1,14 @@
+# Deploy settings (copy .env.example to .env)
+.env
+.env.*
+!.env.example
+
+# Handoff design files stay local, not in the public repo
+docs/design/
+
+# Loose screenshots in the repo root
+/*.png
+
 # Logs
 logs
 *.log

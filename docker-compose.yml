@@ -5,6 +5,8 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
+      args:
+        SITE_URL: https://${SITE_DOMAIN:?set SITE_DOMAIN in .env}
     image: batik-giriloyo-web:latest
     restart: unless-stopped
     read_only: true
@@ -26,14 +28,15 @@ services:
       - proxy
     labels:
       - traefik.enable=true
-      - traefik.docker.network=proxy
-      - traefik.http.routers.batik-giriloyo.rule=Host(`batikgiriloyo.hokya.dev`)
-      - traefik.http.routers.batik-giriloyo.entrypoints=websecure
+      - traefik.docker.network=${TRAEFIK_NETWORK:?set TRAEFIK_NETWORK in .env}
+      - traefik.http.routers.batik-giriloyo.rule=Host(`${SITE_DOMAIN:?set SITE_DOMAIN in .env}`)
+      - traefik.http.routers.batik-giriloyo.entrypoints=${TRAEFIK_ENTRYPOINT:?set TRAEFIK_ENTRYPOINT in .env}
       - traefik.http.routers.batik-giriloyo.tls=true
-      - traefik.http.routers.batik-giriloyo.tls.certresolver=myresolver
+      - traefik.http.routers.batik-giriloyo.tls.certresolver=${TRAEFIK_CERTRESOLVER:?set TRAEFIK_CERTRESOLVER in .env}
       - traefik.http.routers.batik-giriloyo.service=batik-giriloyo
       - traefik.http.services.batik-giriloyo.loadbalancer.server.port=8080
 
 networks:
   proxy:
     external: true
+    name: ${TRAEFIK_NETWORK:?set TRAEFIK_NETWORK in .env}

@@ -1,24 +1,24 @@
 import { Link } from 'react-router-dom'
 import { useContent, useLang } from '../lib/i18n'
-import { image } from '../lib/images'
+import { img, SIZES } from '../lib/images'
 import { ArrowRight, Bag, Users } from './Icons'
 
 export default function Intro() {
   const t = useContent()
   const lang = useLang()
   const cards = [
-    { ...t.intro.cards[0], icon: Bag, img: image('bg-002'), alt: t.alt.intro1, to: `/${lang}/#koleksi` },
-    { ...t.intro.cards[1], icon: Users, img: image('bg-003'), alt: t.alt.intro2, to: `/${lang}/#paket-wisata` },
+    { ...t.intro.cards[0], icon: Bag, img: img('bg-002', SIZES.half), alt: t.alt.intro1, to: `/${lang}/#koleksi` },
+    { ...t.intro.cards[1], icon: Users, img: img('bg-003', SIZES.half), alt: t.alt.intro2, to: `/${lang}/#paket-wisata` },
   ]
   return (
     <section aria-label={`${cards[0].title}, ${cards[1].title}`} className="bg-ivory pt-4 pb-14 sm:pb-16 lg:pt-6 xl:pb-20">
       <div className="container-site grid gap-6 md:grid-cols-2 xl:gap-8">
-        {cards.map(({ title, body, link, icon: Icon, img, alt, to }) => (
+        {cards.map(({ title, body, link, icon: Icon, img: photo, alt, to }) => (
           <article
             key={title}
             className="card-surface grid shadow-none overflow-hidden sm:grid-cols-[42%_minmax(0,1fr)] md:grid-cols-1 xl:grid-cols-[44%_minmax(0,1fr)]"
           >
-            <img src={img} alt={alt} loading="lazy" className="aspect-[4/3] size-full object-cover sm:aspect-auto md:aspect-[16/9] xl:aspect-auto" />
+            <img {...photo} alt={alt} loading="lazy" className="aspect-[4/3] size-full object-cover sm:aspect-auto md:aspect-[16/9] xl:aspect-auto" />
             <div className="flex flex-col justify-center p-6 xl:p-9">
               <span className="inline-flex size-11 items-center justify-center rounded-full bg-forest text-paper">
                 <Icon className="size-5" />

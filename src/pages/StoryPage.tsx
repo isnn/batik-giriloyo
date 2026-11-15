@@ -7,7 +7,7 @@ import Seo from '../components/Seo'
 import { getStories } from '../content'
 import { formatDate } from '../lib/dates'
 import { useContent, useLang } from '../lib/i18n'
-import { image } from '../lib/images'
+import { img } from '../lib/images'
 
 export default function StoryPage() {
   const t = useContent()
@@ -36,8 +36,9 @@ export default function StoryPage() {
           <h1 className="mt-3 text-3xl leading-tight font-semibold text-balance sm:text-4xl lg:text-5xl">{story.title}</h1>
           <p className="lead mt-5">{story.excerpt}</p>
           <img
-            src={image(story.image)}
+            {...img(story.image, '(min-width: 768px) 48rem, 100vw')}
             alt={story.alt}
+            fetchPriority="high"
             className="mt-8 aspect-[16/10] w-full rounded-2xl object-cover"
           />
           <div className="mt-8 flex flex-col gap-5 text-[1.0625rem] leading-[1.8] text-ink/90">

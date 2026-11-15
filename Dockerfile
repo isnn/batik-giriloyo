@@ -5,6 +5,8 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
 COPY . .
+# Public origin written into robots.txt and sitemap.xml (passed from SITE_DOMAIN in .env).
+ARG SITE_URL
 RUN npm run build
 
 # Serve: static files only, non-root nginx on 8080.

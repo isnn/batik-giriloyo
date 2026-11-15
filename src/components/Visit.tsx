@@ -1,6 +1,6 @@
 import { getConfig } from '../content'
 import { useContent } from '../lib/i18n'
-import { image } from '../lib/images'
+import { img, SIZES } from '../lib/images'
 import ButtonLink from './ButtonLink'
 import { Clock, Pin, WhatsApp } from './Icons'
 import Ornament from './Ornament'
@@ -13,7 +13,7 @@ export default function Visit() {
       {/* Desktop, as in the design: the photo sits under the heading with a soft left scrim, clears in the
           middle, then deepens to solid green behind the contacts. */}
       <div className="absolute inset-0 hidden lg:block">
-        <img src={image('bg-016')} alt={t.alt.visit} loading="lazy" className="size-full object-cover object-[35%_center]" />
+        <img {...img('bg-016', SIZES.full)} alt={t.alt.visit} loading="lazy" className="size-full object-cover object-[35%_center]" />
         <div
           aria-hidden="true"
           className="absolute inset-0 bg-[linear-gradient(90deg,rgb(7_44_32/0.88)_0%,rgb(7_44_32/0.6)_28%,rgb(7_44_32/0.12)_50%,rgb(7_44_32/0.55)_60%,rgb(7_44_32/0.97)_68%,#072c20_76%)]"
@@ -31,7 +31,7 @@ export default function Visit() {
             {t.visit.cta}
           </ButtonLink>
           <img
-            src={image('bg-016')}
+            {...img('bg-016', SIZES.full)}
             alt={t.alt.visit}
             loading="lazy"
             className="mt-8 aspect-[16/9] w-full rounded-xl object-cover lg:hidden"

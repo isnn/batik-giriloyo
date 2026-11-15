@@ -2,6 +2,7 @@ import { Fragment, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { getConfig } from '../content'
 import { useContent, useLang } from '../lib/i18n'
+import { waLink } from '../lib/whatsapp'
 import { Clock, Close, Menu, Pin, WhatsApp } from './Icons'
 import LanguageSwitch from './LanguageSwitch'
 import MoreMenu from './MoreMenu'
@@ -15,11 +16,11 @@ export default function Header({ active }: { active?: NavKey }) {
   const [open, setOpen] = useState(false)
   const items = navItems(lang, t)
   const more = moreItems(lang, t)
-  const waHref = `${config.phones[0].waUrl}?text=${encodeURIComponent(t.common.waGeneral)}`
+  const waHref = waLink(t.common.waGeneral)
   const utility = [
     { icon: Clock, text: config.hours[lang], className: 'flex' },
     { icon: Pin, text: config.address, className: 'hidden lg:flex' },
-    { icon: WhatsApp, text: `WA ${config.phones[0].display}`, href: config.phones[0].waUrl, className: 'hidden lg:flex' },
+    { icon: WhatsApp, text: `WA ${config.phones[0].display}`, href: waHref, className: 'hidden lg:flex' },
   ]
 
   useEffect(() => {
@@ -54,8 +55,9 @@ export default function Header({ active }: { active?: NavKey }) {
 
       <div className="border-b border-ivory-alt bg-paper/95 backdrop-blur">
         <div className="container-site flex h-16 items-center justify-between gap-4 xl:h-[5.5rem]">
-          <Link to={`/${lang}/`} className="rounded" aria-label={`Batik Giriloyo, ${t.nav.home}`}>
+          <Link to={`/${lang}/`} className="rounded">
             <Wordmark />
+            <span className="sr-only">, {t.nav.home}</span>
           </Link>
 
           <nav aria-label={t.common.mainNav} className="hidden xl:block">

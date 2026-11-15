@@ -2,20 +2,30 @@ import { Link } from 'react-router-dom'
 import type { Story } from '../content'
 import { formatDate } from '../lib/dates'
 import { useContent, useLang } from '../lib/i18n'
-import { image } from '../lib/images'
+import { img } from '../lib/images'
 import { ArrowRight } from './Icons'
 
 /** Story teaser: photo, date, title, two-line excerpt. The whole card is one link. */
-export default function StoryCard({ story, headingLevel = 3 }: { story: Story; headingLevel?: 2 | 3 }) {
+/** `priority`: the card is in the first screen, so load its photo at once (it is the page's largest paint). */
+export default function StoryCard({
+  story,
+  headingLevel = 3,
+  priority = false,
+}: {
+  story: Story
+  headingLevel?: 2 | 3
+  priority?: boolean
+}) {
   const t = useContent()
   const lang = useLang()
   const Heading = headingLevel === 2 ? 'h2' : 'h3'
   return (
     <article className="group relative grid h-full grid-cols-[40%_minmax(0,1fr)] gap-5">
       <img
-        src={image(story.image)}
+        {...img(story.image, '(min-width: 1024px) 15vw, 40vw')}
         alt={story.alt}
-        loading="lazy"
+        loading={priority ? 'eager' : 'lazy'}
+        fetchPriority={priority ? 'high' : 'auto'}
         className="aspect-[4/5] w-full rounded-xl object-cover"
       />
       <div className="flex min-w-0 flex-col">

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useContent, useLang } from '../lib/i18n'
-import { image } from '../lib/images'
+import { img, SIZES, srcSet } from '../lib/images'
 import ButtonLink from './ButtonLink'
 import { ArrowRight, Clock, Pin, Users } from './Icons'
 import Ornament from './Ornament'
@@ -17,9 +17,9 @@ export default function Hero() {
     <section aria-labelledby="hero-title" className="relative overflow-hidden bg-gradient-to-b from-paper from-60% to-ivory">
       <div className="relative lg:fade-photo-hero lg:absolute lg:inset-y-0 lg:right-0 lg:left-[40%]">
         <picture>
-          <source media="(min-width: 1024px)" srcSet={image('bg-017')} />
+          <source media="(min-width: 1024px)" srcSet={srcSet('bg-017')} sizes="60vw" />
           <img
-            src={image('bg-001')}
+            {...img('bg-001', SIZES.full)}
             alt={t.alt.hero}
             fetchPriority="high"
             className="aspect-[4/3] w-full object-cover object-[65%_center] sm:aspect-[16/9] lg:aspect-auto lg:h-full lg:object-[30%_center]"

@@ -29,9 +29,9 @@ export default function StoriesPage() {
             {fill(t.pagination.summary, { from: current.from, to: current.to, total: current.total })}
           </p>
           <ul className="mt-6 grid gap-x-6 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
-            {current.items.map((story) => (
+            {current.items.map((story, i) => (
               <li key={story.slug}>
-                <StoryCard story={story} headingLevel={2} />
+                <StoryCard story={story} headingLevel={2} priority={i < 3} />
               </li>
             ))}
           </ul>
